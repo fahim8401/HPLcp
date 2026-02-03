@@ -1,0 +1,23 @@
+{
+  "dom_1770145067": {
+    "domain_id": "dom_1770145067",
+    "records": [
+      {
+        "id": "rec_def_1",
+        "type": "A",
+        "name": "@",
+        "value": "127.0.0.1",
+        "ttl": 3600
+      },
+      {
+        "id": "rec_def_2",
+        "type": "CNAME",
+        "name": "www",
+        "value": "@",
+        "ttl": 3600
+      }
+    ],
+    "revision": 1,
+    "last_updated": "2026-02-03 18:57:47"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dom_1770145067",
+    "name": "rtprofitness.com",
+    "tenant": "admin",
+    "mode": "managed",
+    "status": "pending",
+    "nameservers": [
+      "ns1.panel.host",
+      "ns2.panel.host"
+    ],
+    "last_dns_change": "2026-02-03 18:57:47"
+  }
+]

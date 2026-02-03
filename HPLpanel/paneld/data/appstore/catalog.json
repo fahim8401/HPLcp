@@ -1,0 +1,109 @@
+[
+  {
+    "id": "wordpress",
+    "name": "WordPress",
+    "version": "6.3.1",
+    "vendor": "WordPress.org",
+    "category": "CMS",
+    "description": "The world's most popular website builder.",
+    "changelog": "Security updates and performance improvements.",
+    "risk_level": "low",
+    "last_updated": "2023-10-20",
+    "target_types": [
+      "new_site",
+      "existing_site"
+    ],
+    "requirements": {
+      "php_version": "\u003e=7.4",
+      "db_required": true,
+      "db_type": "MariaDB",
+      "extensions": [
+        "curl",
+        "gd",
+        "mbstring",
+        "xml",
+        "zip"
+      ],
+      "disk_space": "100MB"
+    },
+    "install_options": [
+      {
+        "name": "site_title",
+        "label": "Site Title",
+        "type": "text",
+        "default": "My Blog"
+      },
+      {
+        "name": "admin_user",
+        "label": "Admin Username",
+        "type": "text",
+        "default": "admin"
+      },
+      {
+        "name": "admin_pass",
+        "label": "Admin Password",
+        "type": "password"
+      },
+      {
+        "name": "admin_email",
+        "label": "Admin Email",
+        "type": "text"
+      }
+    ],
+    "download_url": "https://wordpress.org/latest.zip"
+  },
+  {
+    "id": "joomla",
+    "name": "Joomla",
+    "version": "4.4.0",
+    "vendor": "Open Source Matters",
+    "category": "CMS",
+    "description": "Award-winning content management system.",
+    "changelog": "Bug fixes and minor features.",
+    "risk_level": "medium",
+    "last_updated": "2023-10-15",
+    "target_types": [
+      "new_site"
+    ],
+    "requirements": {
+      "php_version": "\u003e=8.0",
+      "db_required": true,
+      "db_type": "MariaDB",
+      "extensions": [
+        "gd",
+        "xml",
+        "zlib"
+      ],
+      "disk_space": "150MB"
+    },
+    "install_options": null,
+    "download_url": "https://github.com/joomla/joomla-cms/releases/download/4.4.0/Joomla_4.4.0-Stable-Full_Package.zip"
+  },
+  {
+    "id": "phpmyadmin",
+    "name": "phpMyAdmin",
+    "version": "5.2.1",
+    "vendor": "phpMyAdmin",
+    "category": "Databases",
+    "description": "A tool written in PHP, intended to handle the administration of MySQL over the Web.",
+    "changelog": "Security hardening.",
+    "risk_level": "high",
+    "last_updated": "2023-09-10",
+    "target_types": [
+      "existing_site"
+    ],
+    "requirements": {
+      "php_version": "\u003e=7.2",
+      "db_required": false,
+      "db_type": "",
+      "extensions": [
+        "mysqli",
+        "json",
+        "mbstring"
+      ],
+      "disk_space": "50MB"
+    },
+    "install_options": null,
+    "download_url": "https://files.phpmyadmin.net/phpMyAdmin/5.2.1/phpMyAdmin-5.2.1-all-languages.zip"
+  }
+]
